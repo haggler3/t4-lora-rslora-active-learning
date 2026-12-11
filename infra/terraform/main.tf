@@ -1,13 +1,13 @@
 terraform {
-  required_version = ">= 1.5.0"
+  required_version = ">= 1.5.0, <= 1.17.2" # cap at last CLI release before HCSEC-2026-64 (Dec 2026 HashiCorp CI breach)
   required_providers {
     google = {
       source  = "hashicorp/google"
-      version = ">= 5.0.0"
+      version = "= 8.12.0" # pinned: released Nov 17 2026, before HCSEC-2026-64
     }
     random = {
       source  = "hashicorp/random"
-      version = ">= 3.5.0"
+      version = "= 3.9.0" # pinned: released May 12 2026, before HCSEC-2026-64
     }
   }
 }
